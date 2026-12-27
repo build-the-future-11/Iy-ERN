@@ -10,9 +10,9 @@ const vercel = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url
 test('submission and ecosystem links use the verified public FinanceMeta origin', () => {
   assert.match(app, /https:\/\/finance-meta-landing\.vercel\.app/)
   assert.match(app, /https:\/\/finance4all-global-reach\.vercel\.app/)
-  assert.match(app, /https:\/\/thebu1ld\.com\/network/)
+  assert.match(app, /https:\/\/thebu1ld\.com\/projects/)
   assert.match(app, /PROJECT_DIRECTORY_URL = `\$\{FINANCEMETA_URL\}\/projects`/)
-  assert.match(story, /all 48 project webpages/i)
+  assert.match(story, /complete project catalog/i)
   assert.match(app, /https:\/\/tally\.so\/r\/b5BBko/)
   assert.match(app, /https:\/\/tally\.so\/r\/RGXXLJ/)
   assert.doesNotMatch(app, /your-google-form-link/)
